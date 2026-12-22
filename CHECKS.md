@@ -15,15 +15,15 @@
 
 | Input | Expected | Got |
 |---|---|---|
-| (just press Enter) | `rating: weak`, `reason: too short`, `reason: missing uppercase`, `reason: missing lowercase`, `reason: missing digit`, `reason: missing symbol` | |
-| one space | `rating: weak`, `reason: too short`, `reason: missing uppercase`, `reason: missing lowercase`, `reason: missing digit`| |
-| eight spaces | `rating: medium`, `reason: missing uppercase`, `reason: missing lowercase`, `reason: missing digit` | |
+| (just press Enter) | `rating: weak`, `reason: too short`, `reason: missing uppercase`, `reason: missing lowercase`, `reason: missing digit`, `reason: missing symbol` | `rating: weak`, `reason: too short`, `reason: missing uppercase`, `reason: missing lowercase`, `reason: missing digit`, `reason: missing symbol` |
+| one space | `rating: weak`, `reason: too short`, `reason: missing uppercase`, `reason: missing lowercase`, `reason: missing digit`| `rating: weak`, `reason: too short`, `reason: missing uppercase`, `reason: missing lowercase`, `reason: missing digit` |
+| eight spaces | `rating: medium`, `reason: missing uppercase`, `reason: missing lowercase`, `reason: missing digit` | `rating: medium`, `reason: missing uppercase`, `reason: missing lowercase`, `reason: missing digit` |
 | ` Sunset7` (one space in front) | `rating: medium` | `rating: medium` |
 | `Sunse7!` (7 characters) | `rating: weak`, `reason: too short` | `rating: weak`, `reason: too short`|
-| `Sunsetroad7` (11 characters, three types) | `rating: medium`, `reason: missing symbol`| |
+| `Sunsetroad7` (11 characters, three types) | `rating: medium`, `reason: missing symbol`| `rating: medium`, `reason: missing symbol` |
 | `sunsetroad7!` (12 characters, three types) | `rating: strong`, `reason: missing uppercase`| |
-| `sunsetroad77` (12 characters, two types) | `rating: medium`, `reason: missing uppercase`, `reason: missing symbol`| |
-| `sunsetroadway` (13 characters, one type) | `rating: medium`, `reason: missing uppercase`, `reason: missing digit`, `reason: missing symbol`| |
+| `sunsetroad77` (12 characters, two types) | `rating: medium`, `reason: missing uppercase`, `reason: missing symbol`| `rating: medium`, `reason: missing uppercase`, `reason: missing symbol` |
+| `sunsetroadway` (13 characters, one type) | `rating: medium`, `reason: missing uppercase`, `reason: missing digit`, `reason: missing symbol`| `rating: medium`, `reason: missing uppercase`, `reason: missing digit`, `reason: missing symbol` |
 | `sunsetroadways` (14 characters, one type) | `rating: strong`, `reason: missing uppercase`, `reason: missing digit`, `reason: missing symbol` | |
 
 
@@ -32,6 +32,6 @@
 
 | Input | Expected | Got |
 |---|---|---|
-| `SUNSET7!` | `rating: medium`, `reason: missing lowercase` | |
-| `Sunsets!` | `rating: medium`, `reason: missing digit` | |
-| `Sunset77` | `rating: medium`, `reason: missing symbol` | |
+| `SUNSET7!` | `rating: medium`, `reason: missing lowercase` | `rating: medium`, `reason: missing lowercase` |
+| `Sunsets!` | `rating: medium`, `reason: missing digit` | `rating: medium`, `reason: missing digit` |
+| `Sunset77` | `rating: medium`, `reason: missing symbol` | `rating: medium`, `reason: missing symbol`|
