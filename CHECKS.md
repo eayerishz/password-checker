@@ -5,7 +5,7 @@
 |---|---|---|
 | `Sun7!` | `rating: weak`, `reason: too short` | `rating: weak`, `reason: too short` |
 | `Sunset7!` | `rating: medium` | `rating: medium` |
-| `sunset7!` | `rating: medium`, `reason: missing uppercase` | |
+| `sunset7!` | `rating: medium`, `reason: missing uppercase` | `rating: medium`, `reason: missing uppercase` |
 | `Sunset-Road-7` | `rating: strong` | |
 | `purple lamp river` | `rating: strong`, `reason: missing uppercase`, `reason: missing digit` | |
 
