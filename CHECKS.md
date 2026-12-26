@@ -6,8 +6,8 @@
 | `Sun7!` | `rating: weak`, `reason: too short` | `rating: weak`, `reason: too short` |
 | `Sunset7!` | `rating: medium` | `rating: medium` |
 | `sunset7!` | `rating: medium`, `reason: missing uppercase` | `rating: medium`, `reason: missing uppercase` |
-| `Sunset-Road-7` | `rating: strong` | |
-| `purple lamp river` | `rating: strong`, `reason: missing uppercase`, `reason: missing digit` | |
+| `Sunset-Road-7` | `rating: strong` | `rating: strong` |
+| `purple lamp river` | `rating: strong`, `reason: missing uppercase`, `reason: missing digit` | `rating: strong`, `reason: missing uppercase`, `reason: missing digit` |
 
 
 ## Section 2. Awkward Inputs.
@@ -16,15 +16,15 @@
 | Input | Expected | Got |
 |---|---|---|
 | (just press Enter) | `rating: weak`, `reason: too short`, `reason: missing uppercase`, `reason: missing lowercase`, `reason: missing digit`, `reason: missing symbol` | `rating: weak`, `reason: too short`, `reason: missing uppercase`, `reason: missing lowercase`, `reason: missing digit`, `reason: missing symbol` |
-| one space | `rating: weak`, `reason: too short`, `reason: missing uppercase`, `reason: missing lowercase`, `reason: missing digit`| `rating: weak`, `reason: too short`, `reason: missing uppercase`, `reason: missing lowercase`, `reason: missing digit` |
+| one space | `rating: weak`, `reason: too short`, `reason: missing uppercase`, `reason: missing lowercase`, `reason: missing digit` | `rating: weak`, `reason: too short`, `reason: missing uppercase`, `reason: missing lowercase`, `reason: missing digit` |
 | eight spaces | `rating: medium`, `reason: missing uppercase`, `reason: missing lowercase`, `reason: missing digit` | `rating: medium`, `reason: missing uppercase`, `reason: missing lowercase`, `reason: missing digit` |
 | ` Sunset7` (one space in front) | `rating: medium` | `rating: medium` |
-| `Sunse7!` (7 characters) | `rating: weak`, `reason: too short` | `rating: weak`, `reason: too short`|
-| `Sunsetroad7` (11 characters, three types) | `rating: medium`, `reason: missing symbol`| `rating: medium`, `reason: missing symbol` |
-| `sunsetroad7!` (12 characters, three types) | `rating: strong`, `reason: missing uppercase`| |
+| `Sunse7!` (7 characters) | `rating: weak`, `reason: too short` | `rating: weak`, `reason: too short` |
+| `Sunsetroad7` (11 characters, three types) | `rating: medium`, `reason: missing symbol` | `rating: medium`, `reason: missing symbol` |
+| `sunsetroad7!` (12 characters, three types) | `rating: strong`, `reason: missing uppercase` | `rating: strong`, `reason: missing uppercase` |
 | `sunsetroad77` (12 characters, two types) | `rating: medium`, `reason: missing uppercase`, `reason: missing symbol`| `rating: medium`, `reason: missing uppercase`, `reason: missing symbol` |
-| `sunsetroadway` (13 characters, one type) | `rating: medium`, `reason: missing uppercase`, `reason: missing digit`, `reason: missing symbol`| `rating: medium`, `reason: missing uppercase`, `reason: missing digit`, `reason: missing symbol` |
-| `sunsetroadways` (14 characters, one type) | `rating: strong`, `reason: missing uppercase`, `reason: missing digit`, `reason: missing symbol` | |
+| `sunsetroadway` (13 characters, one type) | `rating: medium`, `reason: missing uppercase`, `reason: missing digit`, `reason: missing symbol` | `rating: medium`, `reason: missing uppercase`, `reason: missing digit`, `reason: missing symbol` |
+| `sunsetroadways` (14 characters, one type) | `rating: strong`, `reason: missing uppercase`, `reason: missing digit`, `reason: missing symbol` | `rating: strong`, `reason: missing uppercase`, `reason: missing digit`, `reason: missing symbol` |
 
 
 ## Step 2.
@@ -34,4 +34,4 @@
 |---|---|---|
 | `SUNSET7!` | `rating: medium`, `reason: missing lowercase` | `rating: medium`, `reason: missing lowercase` |
 | `Sunsets!` | `rating: medium`, `reason: missing digit` | `rating: medium`, `reason: missing digit` |
-| `Sunset77` | `rating: medium`, `reason: missing symbol` | `rating: medium`, `reason: missing symbol`|
+| `Sunset77` | `rating: medium`, `reason: missing symbol` | `rating: medium`, `reason: missing symbol` |
