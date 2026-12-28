@@ -35,3 +35,12 @@
 | `SUNSET7!` | `rating: medium`, `reason: missing lowercase` | `rating: medium`, `reason: missing lowercase` |
 | `Sunsets!` | `rating: medium`, `reason: missing digit` | `rating: medium`, `reason: missing digit` |
 | `Sunset77` | `rating: medium`, `reason: missing symbol` | `rating: medium`, `reason: missing symbol` |
+
+
+## Step 7.
+### `checker.py`
+
+| Input | Expected | Got |
+|---|---|---|
+| `Sunsetroadways7!` (16 characters, four types) | `rating: strong` | `rating: strong` |
+| `Sunsetroad7!` (12 characters, four types) | `rating: strong` | `rating: strong` |
