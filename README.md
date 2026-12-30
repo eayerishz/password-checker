@@ -102,7 +102,7 @@ else:
 
 3. Pressing Enter creates an account with no password. What does `has_digit` return then, and why does that get past the `if`?
 
-   Answer: For an empty password the loop never runs, so the function reaches its end without `return` and gives back none. Since it is an empty password making `if has_digit(password) == False:` still false, the  `if` is skipped and the `else` prints `Account created.`
+   Answer: For an empty password the loop never runs, so the function reaches its end without `return` and gives back none. Since it is an empty password making `if has_digit(password) == False:` still false. It is because none is not equal to false. The  `if` is skipped because the condition it has is not true, so the `else` prints `Account created.` 
 
 4. The rejected message has a problem of its own. If this program's output were saved to a log file, who could read what?
 
@@ -118,7 +118,7 @@ else:
 
 * The `checker.py` only checks the character and types based on the rule. It can't tell a common typed passwords. `Sunsetroadways7!` is long enough to be rated strong on length alone. `Sunsetroad7!` is rated strong by the rule typed on it which is 12 characters with at least three types. Both have the same weakness of having common words, then a digit and a symbol at the end. The attacker would guess it early because of the pattern.
 
-## AI use
+## AI Use
 
 * Claude - It explained concepts, gave hints, reviewed my code, my checks, guided me step by step, and helped organize my notes into this README. 
 
