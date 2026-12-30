@@ -51,5 +51,5 @@
 
 | Program | Input | Expected | Got |
 |---|---|---|---|
-| account.py | `sunset7` | `Account created.` | |
-| account.py | `(just press Enter)` | `Rejected: password has no digit.` | |
+| account.py | `sunset7` | `Account created.` | `Rejected: sunset7 has no digit.` |
+| account.py | `(just press Enter)` | `Rejected: password has no digit.` | `Account created.` |
