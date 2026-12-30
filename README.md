@@ -116,7 +116,7 @@ else:
 
 ## Limitations
 
-* The `checker.py` only checks the character and types based on the rule. It can't tell a common typed passwords. `Sunsetroadways7!` is long enough to be rated strong on length alone. `Sunsetroad7!` is rated strong by the rule typed on it which is 12 characters with at least three types. Both have the same weakness of having common words, then a digit and a symbol at the end. The attacker would guess it early because of the pattern.
+* The `checker.py` only checks the character and types based on the rule. It can't tell a common typed passwords. `Sunsetroadways7!` is long enough to be rated strong on length alone. A password of 12 or 13 characters with at least three of the four types is also rated strong, such as `Sunsetroad7!`. Both have the same weakness of having common words, then a digit and a symbol at the end. The attacker would guess it early because of the pattern.
 
 ## AI Use
 
