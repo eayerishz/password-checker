@@ -44,3 +44,12 @@
 |---|---|---|
 | `Sunsetroadways7!` (16 characters, four types) | `rating: strong` | `rating: strong` |
 | `Sunsetroad7!` (12 characters, four types) | `rating: strong` | `rating: strong` |
+
+
+## Section 4. Find the insecure thing
+### `account.py`
+
+| Program | Input | Expected | Got |
+|---|---|---|---|
+| account.py | `sunset7` | `Account created.` | |
+| account.py | `(just press Enter)` | `Rejected: password has no digit.` | |
